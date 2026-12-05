@@ -26,4 +26,4 @@ def surge_volume(flow,holdt,fill):
 	return ((2*V/math.pi) ** 1/3, V)
 
 if __name__ == "__main__":
-	print(surge_volume(3171.8,5,0.5))
+	print(two_ph(6164.34872035321,42.2451,70.242658520246,5))
