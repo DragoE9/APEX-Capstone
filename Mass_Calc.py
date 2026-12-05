@@ -15,7 +15,7 @@ def mass_corrector(V,thickness,density):
     return vessel_mass(D,h,thickness,density)
 
 if __name__ == "__main__":
-    V = 392.77
-    thickness = 0.1
     density = 7930
+    V = 2482378/density
+    thickness = 0.1
     print(mass_corrector(V,thickness,density))
